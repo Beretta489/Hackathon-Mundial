@@ -1,0 +1,21 @@
+:root{
+  --bg: #0d1117;
+  --panel: #161b22;
+  --text: #e6edf3;
+  --accent: #58a6ff;
+  --muted: #8b949e;
+}
+body{margin:0;font-family:Inter, Roboto, sans-serif;background:var(--bg);color:var(--text)}
+.app-root{padding:24px}
+header h1{font-family:Montserrat, sans-serif;color:var(--accent);text-align:center}
+.nav-buttons{text-align:center;margin:16px 0}
+.nav-buttons button{background:#238636;color:#fff;border:none;padding:10px 16px;border-radius:8px;margin:0 8px}
+.candidates-table{width:100%;max-width:1200px;margin:12px auto;border-collapse:collapse;background:var(--panel);border-radius:8px;overflow:hidden}
+.candidates-table th,.candidates-table td{padding:12px 16px;border-bottom:1px solid #20262c}
+.candidates-table th{background:#238636;color:#fff;font-weight:600}
+.mini-planet-globe{width:28px;height:28px;border-radius:50%}
+.loading{text-align:center;color:var(--muted)}
+.modal-inner{display:flex;gap:20px}
+.globe-placeholder{width:380px;height:380px;border-radius:50%;background:linear-gradient(135deg,#2b6fd6,#88e0ff)}
+.info-list{color:var(--text)}
+.close{position:absolute;right:16px;top:8px;background:none;border:none;color:var(--muted);font-size:28px}

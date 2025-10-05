@@ -1,0 +1,12 @@
+pandas
+lightkurve
+numpy
+joblib
+tqdm
+tensorflow
+scikit-learn
+streamlit
+plotly-express
+lightkurve[all]
+fastapi
+uvicorn[standard]

@@ -1,0 +1,198 @@
+2025-10-05 01:07:16,058 - INFO - Inicializando o banco de dados...
+2025-10-05 01:07:16,060 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:07:33,040 - INFO - Inicializando o banco de dados...
+2025-10-05 01:07:33,041 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:09:59,104 - INFO - Inicializando o banco de dados...
+2025-10-05 01:09:59,105 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:10:13,356 - INFO - Inicializando o banco de dados...
+2025-10-05 01:10:13,361 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:10:24,166 - INFO - Inicializando o banco de dados...
+2025-10-05 01:10:24,168 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:10:25,912 - INFO - Inicializando o banco de dados...
+2025-10-05 01:10:25,914 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:10:31,561 - INFO - Buscando dados para TIC 25155310
+2025-10-05 01:10:31,944 - INFO - Inicializando o banco de dados...
+2025-10-05 01:10:31,947 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:10:32,383 - WARNING - From C:\Users\Adm\Desktop\Machile_treinar\.venv\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-10-05 01:13:42,985 - INFO - Inicializando o banco de dados...
+2025-10-05 01:13:42,986 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:14:16,264 - INFO - Inicializando o banco de dados...
+2025-10-05 01:14:16,265 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:14:25,367 - INFO - Inicializando o banco de dados...
+2025-10-05 01:14:25,368 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:17:52,483 - INFO - Inicializando o banco de dados...
+2025-10-05 01:17:52,485 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:20:27,463 - INFO - 2% (297/17971) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:20:30,205 - INFO - 5% (983/19261) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:20:33,395 - INFO - 2% (399/18699) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:20:37,040 - WARNING - Warning: 30% (5871/19412) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:20:39,864 - INFO - 1% (218/14898) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:20:43,646 - INFO - 2% (281/15973) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:20:46,471 - INFO - 1% (86/16416) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:20:49,179 - INFO - 8% (1193/14555) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:20:52,063 - INFO - 1% (248/17337) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:20:55,273 - INFO - 3% (529/18197) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:20:58,050 - INFO - 3% (566/18749) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:21:01,146 - INFO - 3% (508/19373) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:21:04,179 - INFO - 2% (372/19811) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:21:10,681 - INFO - 0% (454/108083) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:21:16,327 - INFO - 0% (323/103848) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:21:23,633 - INFO - 1% (1304/113535) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:21:30,583 - INFO - 0% (200/104910) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:21:36,958 - INFO - 1% (1184/109110) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:21:40,813 - INFO - Inicializando o banco de dados...
+2025-10-05 01:21:40,815 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:21:42,767 - INFO - 0% (267/103965) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:21:49,343 - INFO - 0% (224/100890) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:21:52,512 - INFO - 2% (356/18921) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:21:55,644 - INFO - 0% (41/17326) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:21:56,699 - INFO - Inicializando o banco de dados...
+2025-10-05 01:21:56,700 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:21:58,461 - INFO - 0% (51/18011) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:01,292 - INFO - 1% (254/18183) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:04,053 - INFO - 0% (36/16812) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:07,005 - INFO - 0% (61/17305) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:09,806 - INFO - 0% (25/17483) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:15,836 - INFO - 0% (235/104760) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:21,873 - INFO - 0% (206/104387) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:28,122 - INFO - 0% (459/104361) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:34,197 - INFO - 0% (331/111227) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:41,782 - INFO - 0% (382/116462) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:45,025 - INFO - 0% (71/19407) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:47,724 - INFO - 0% (83/17457) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:50,243 - INFO - 0% (60/17391) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:53,070 - INFO - 0% (57/17395) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:55,719 - INFO - 0% (43/18535) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:22:58,339 - INFO - 1% (94/17861) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:01,476 - INFO - 0% (81/18934) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:04,301 - INFO - 1% (116/19631) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:07,217 - INFO - 8% (1658/20262) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:10,193 - INFO - 1% (251/19536) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:13,258 - INFO - 1% (132/19402) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:16,489 - INFO - 2% (374/18098) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:19,318 - INFO - 2% (297/18655) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:22,138 - INFO - 1% (221/18918) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:25,256 - INFO - 2% (319/17713) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:28,214 - INFO - 1% (126/18034) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:31,304 - INFO - 1% (118/19550) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:34,382 - INFO - 0% (19/19292) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:36,961 - INFO - 1% (170/18412) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:40,233 - INFO - 4% (758/18170) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:42,107 - INFO - 2% (15/993) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:44,131 - INFO - 2% (27/1196) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:46,014 - WARNING - Warning: 32% (409/1288) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:47,816 - INFO - 4% (51/1245) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:49,621 - INFO - 8% (100/1282) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:51,499 - INFO - 3% (37/1060) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:53,456 - INFO - 2% (21/1154) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:55,289 - INFO - 3% (39/1320) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:57,190 - INFO - 5% (59/1289) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:23:59,088 - INFO - 6% (72/1248) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:00,999 - INFO - 5% (66/1211) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:02,934 - INFO - 13% (129/968) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:04,821 - INFO - 1% (8/1093) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:06,854 - INFO - 0% (10/3495) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:09,036 - INFO - 0% (11/3600) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:11,080 - INFO - 0% (14/3459) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:13,129 - INFO - 3% (102/3783) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:15,215 - INFO - 2% (63/3635) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:17,269 - INFO - 0% (15/3464) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:19,246 - INFO - 0% (11/3360) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:21,291 - INFO - 0% (15/3879) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:23,260 - INFO - 0% (13/3705) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:25,319 - INFO - 0% (11/3477) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:27,300 - INFO - 0% (16/3477) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:29,456 - INFO - 0% (15/3489) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:32,001 - INFO - 1% (107/11639) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:34,407 - INFO - 1% (77/10713) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:37,009 - INFO - 2% (248/11190) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:39,498 - INFO - 1% (81/11356) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:41,929 - INFO - 1% (102/11759) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:44,693 - INFO - 8% (1013/12154) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:47,262 - INFO - 2% (229/11719) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:49,627 - INFO - 2% (267/10856) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:51,337 - INFO - 1% (8/1196) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:52,976 - INFO - 1% (15/1281) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:54,729 - INFO - 1% (17/1245) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:56,350 - INFO - 1% (13/1304) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:58,023 - INFO - 1% (6/992) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:24:59,693 - INFO - 1% (14/1060) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:01,365 - INFO - 1% (7/1093) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:03,058 - INFO - 1% (5/968) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:04,707 - INFO - 1% (6/1154) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:06,391 - INFO - 0% (6/1211) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:08,100 - INFO - 1% (7/1248) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:09,752 - INFO - 1% (7/1289) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:11,348 - INFO - 1% (12/1320) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:13,187 - INFO - 0% (9/3360) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:15,091 - INFO - 2% (63/3635) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:17,047 - INFO - 3% (102/3783) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:18,846 - INFO - 0% (14/3459) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:20,742 - INFO - 0% (11/3600) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:22,675 - INFO - 0% (10/3495) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:24,481 - INFO - 0% (15/3464) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:26,400 - INFO - 0% (12/3705) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:28,286 - INFO - 0% (15/3489) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:30,074 - INFO - 0% (10/3477) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:31,814 - INFO - 0% (16/3477) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:33,742 - INFO - 0% (14/3879) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:35,974 - INFO - 1% (107/11639) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:38,386 - INFO - 9% (1001/10856) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:41,033 - INFO - 2% (248/11190) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:43,564 - INFO - 1% (80/11356) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:46,112 - INFO - 1% (96/11758) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:48,295 - INFO - 8% (1013/12154) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:50,562 - INFO - 2% (229/11719) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:52,780 - INFO - 1% (60/10713) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:54,978 - INFO - 0% (12/11350) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:57,115 - INFO - 0% (12/11047) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:25:59,427 - INFO - 0% (12/11574) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:26:01,731 - INFO - 0% (12/11730) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:26:04,089 - INFO - 0% (12/10626) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:26:06,326 - INFO - 0% (12/10819) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:26:08,881 - INFO - 0% (12/10902) of the cadences will be ignored due to the quality mask (quality_bitmask=17087).
+2025-10-05 01:26:27,260 - ERROR - Erro ao processar TIC 25155310: Not recognized as a supported data product:
+C:\Users\Adm\.lightkurve\cache\mastDownload\HLSP\hlsp_t16_tess_ffi_s0002-cam4-ccd2-04666498154837086208_tess_v01\hlsp_t16_tess_ffi_s0002-cam4-ccd2-04666498154837086208_tess_v01_llc.fits
+This file may be corrupt due to an interrupted download. Please remove it from your disk and try again.
+2025-10-05 01:31:34,796 - INFO - Inicializando o banco de dados...
+2025-10-05 01:31:34,799 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:32:41,765 - INFO - Inicializando o banco de dados...
+2025-10-05 01:32:41,768 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:32:52,360 - INFO - Inicializando o banco de dados...
+2025-10-05 01:32:52,361 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 01:33:03,425 - INFO - Inicializando o banco de dados...
+2025-10-05 01:33:03,427 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:09:58,892 - INFO - Inicializando o banco de dados...
+2025-10-05 02:09:58,895 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:10:47,868 - INFO - Inicializando o banco de dados...
+2025-10-05 02:10:47,873 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:10:50,065 - INFO - Inicializando o banco de dados...
+2025-10-05 02:10:50,075 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:10:57,909 - INFO - Inicializando o banco de dados...
+2025-10-05 02:10:57,915 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:11:01,865 - INFO - Inicializando o banco de dados...
+2025-10-05 02:11:01,867 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:11:06,619 - INFO - Inicializando o banco de dados...
+2025-10-05 02:11:06,622 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:11:15,966 - INFO - Inicializando o banco de dados...
+2025-10-05 02:11:15,968 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:11:18,602 - INFO - Buscando dados para TIC 277539431
+2025-10-05 02:11:18,975 - WARNING - From C:\Users\Adm\Desktop\Machile_treinar\.venv\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-10-05 02:12:29,417 - INFO - Inicializando o banco de dados...
+2025-10-05 02:12:29,420 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:13:09,688 - INFO - Inicializando o banco de dados...
+2025-10-05 02:13:09,690 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:13:24,949 - INFO - Inicializando o banco de dados...
+2025-10-05 02:13:24,961 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:13:36,305 - INFO - Inicializando o banco de dados...
+2025-10-05 02:13:36,307 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:13:56,345 - INFO - Inicializando o banco de dados...
+2025-10-05 02:13:56,347 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:14:00,156 - INFO - Inicializando o banco de dados...
+2025-10-05 02:14:00,160 - INFO - Banco de dados inicializado com sucesso.
+2025-10-05 02:14:00,211 - INFO - Buscando dados para TIC 277539430
+2025-10-05 02:15:35,660 - ERROR - No data found for target "TIC 277539430".
+2025-10-05 02:15:35,660 - ERROR - Erro ao processar TIC 277539430: Nenhuma curva de luz encontrada para TIC 277539430
+2025-10-05 02:21:22,478 - ERROR - Erro ao processar TIC 277539431: Timeout limit of 600 exceeded.
